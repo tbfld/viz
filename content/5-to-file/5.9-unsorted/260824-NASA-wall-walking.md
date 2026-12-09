@@ -20,7 +20,7 @@ extract: |-
   Gravity Walking Simulator at NASA's Langley Research Center”
 image_credit: (1) NASA, (2) Trisha Brown Dance Company
 created: 2026-11-11-Wed-7:48pm
-updated: 2026-11-19-Thu-11:22pm
+updated: 2026-12-09-Wed-8:53am
 republished:
 aliases: []
 ig_media_id: "17962729614178641"

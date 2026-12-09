@@ -1,5 +1,5 @@
 ---
-title: "2026-10-07: Instagram post"
+title:
 publish: true
 draft: false
 tags:
@@ -7,16 +7,20 @@ tags:
   - psychology
   - orientation
   - graph
-description:
-extract: ""
-image_credit:
+  - military
+description: A hybrid chart diagram showing visual recognition as a function of density and time
+extract: “ORIENTED RANDOMLY”
+image_credit: USAF Air Research and Development Command
 created: 2026-10-15-Thu-12:36pm
-updated: 2026-11-30-Mon-1:8pm
+updated: 2026-12-09-Wed-8:53am
 republished:
 aliases: []
 ig_media_id: "18174859102442858"
-disabled rules: [yaml-title]
+disabled rules:
+  - yaml-title
 ---
+
+Charles Baker and Walter Grether‘s monograph *Visual Presentation of Information*. Project No. 7180; Accession No. AD0043064 (Patterson AFB, OH: Air Force Aerospace Medical Research Lab, Air Research and Development Command, Aug 1954)
 
 ![[18174859102442858-1.jpg]]
 
