@@ -14,7 +14,7 @@ description: screenshot from Attack of the Puppet People (1958)
 extract: Attack of the Puppet People (1958)
 image_credit:
 created: 2026-10-31-Sat-1:19pm
-updated: 2026-11-16-Mon-12:6pm
+updated: 2026-11-30-Mon-2:5pm
 republished:
 aliases: []
 ig_media_id: "18223325461342375"
