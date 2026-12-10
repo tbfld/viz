@@ -2,7 +2,11 @@
 title: Any sufficiently formal analysis is indistinguishable from a conclusio…
 publish: true
 draft: false
-tags: []
+tags:
+  - diagram
+  - flowchart
+  - joke
+  - mortality
 description: a decision tree that always ends in death
 extract: “choosing your path”
 image_credit: JAVIRROYO

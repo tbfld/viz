@@ -2,7 +2,12 @@
 title: "Charles Bliss demonstrating his Semantography blocks in a quad at the …"
 publish: true
 draft: false
-tags: []
+tags:
+  - 1970s
+  - communications
+  - education
+  - film
+  - language
 description:
 extract: "Charles Bliss demonstrating his Semantography blocks in a quad at the University of Sydney, from the 1974 National Film Board of Canada / Film Australia co-prod"
 image_credit:

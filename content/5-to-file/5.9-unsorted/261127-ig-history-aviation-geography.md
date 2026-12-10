@@ -2,7 +2,13 @@
 title: "History / Aviation / Geography"
 publish: true
 draft: false
-tags: []
+tags:
+  - 1940s
+  - aviation
+  - dataviz
+  - education
+  - geography
+  - orientation
 description:
 extract: "History / Aviation / Geography"
 image_credit:

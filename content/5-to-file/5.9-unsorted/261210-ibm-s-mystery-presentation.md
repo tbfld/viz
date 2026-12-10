@@ -1,17 +1,22 @@
 ---
-title: "Mainly filing this in public to get it off my desktop. Everyone’s seen…"
+title: IBM’s mystery presentation
 publish: true
 draft: false
-tags: []
-description:
-extract: "Mainly filing this in public to get it off my desktop. Everyone’s seen the first one, but I’ve only seen the second one once or twice. I’d love to see the rest"
+tags:
+  - computation
+  - cybernetics
+  - management
+  - presentation
+description: wondering where the rest of it is
+extract: “Everyone’s seen the first one, but I’ve only seen the second one once or twice.”
 image_credit:
-created: 2026-12-10 15:30
-updated: 2026-12-10 15:30
+created: 2026-12-10-Thu-10:31am
+updated: 2026-12-10-Thu-10:43am
 republished:
 aliases: []
 ig_media_id: "17966130377999202"
-disabled rules: [yaml-title]
+disabled rules:
+  - yaml-title
 ---
 
 Mainly filing this in public to get it off my desktop. Everyone’s seen the first one, but I’ve only seen the second one once or twice. I’d love to see the rest of this presentation... #IBM #management #cybermetics

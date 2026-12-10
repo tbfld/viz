@@ -2,7 +2,10 @@
 title: "All roads lead to Hegel, apparently"
 publish: true
 draft: false
-tags: []
+tags:
+  - humor
+  - meme
+  - philosophy
 description:
 extract: "All roads lead to Hegel, apparently"
 image_credit:

@@ -2,7 +2,11 @@
 title: "Esso’s map of the Moon"
 publish: true
 draft: false
-tags: []
+tags:
+  - 1960s
+  - cartography
+  - map
+  - space
 description:
 extract: "Esso’s map of the Moon"
 image_credit:

@@ -6,8 +6,8 @@ tags: []
 description:
 extract: "A _____ is a _____ who has/n't _____"
 image_credit:
-created: 2026-11-09 16:54
-updated: 2026-11-09 16:54
+created: 2026-11-11-Wed-7:48pm
+updated: 2026-12-10-Thu-10:41am
 republished:
 aliases: []
 ig_media_id: "18492385771108647"
