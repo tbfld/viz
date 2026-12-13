@@ -33,3 +33,7 @@ More:
 
 ![[17900496813564410-1.jpg]] — *Originally posted on [Instagram](https://www.instagram.com/p/DcbVHZ3EULv/).*
 
+Added 2026-12-23:
+
+![[2026-12-13-survivorship-bias-medical-papers.jpg]]
+
