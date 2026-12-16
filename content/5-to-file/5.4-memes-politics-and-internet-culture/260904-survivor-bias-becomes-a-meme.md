@@ -12,7 +12,7 @@ description: this is where I put survivor bias memes, refs, gags, etc
 extract: none
 image_credit: various
 created: 2026-10-15-Thu-12:36pm
-updated: 2026-11-19-Thu-4:19pm
+updated: 2026-12-14-Mon-12:31pm
 republished:
 aliases: []
 ig_media_id: "18094251575387221"
