@@ -12,7 +12,7 @@ extract: |-
   a lot it can't handle”
 image_credit: truckslop.joshu.dev/
 created: 2026-10-15-Thu-12:36pm
-updated: 2026-11-11-Wed-2:16pm
+updated: 2026-12-16-Wed-3:11pm
 republished:
 aliases: []
 ig_media_id: "18190788682395267"

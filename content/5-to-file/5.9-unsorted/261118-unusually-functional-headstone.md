@@ -10,7 +10,7 @@ description: a quick meditation on an unusual headstone design
 extract: “the ambivalence of headstone — both a memorial silence and a noisier informational medium”
 image_credit: Wayne Bollin
 created: 2026-11-18-Wed-10:17am
-updated: 2026-11-23-Mon-11:26am
+updated: 2026-12-16-Wed-2:56pm
 republished:
 aliases: []
 ig_media_id: "17910187011656862"
@@ -20,7 +20,7 @@ disabled rules:
 
 Unusually functional headstone
 
-(cf. [[261118-ig-unusually-dysfunctional-historical-plaque]])
+(cf. [[261118-unusually-dysfunctional-historical-plaque]])
 
 ![[17910187011656862-1.jpg]]
 

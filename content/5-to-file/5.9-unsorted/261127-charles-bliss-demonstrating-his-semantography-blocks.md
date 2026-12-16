@@ -11,8 +11,8 @@ tags:
 description:
 extract: "Charles Bliss demonstrating his Semantography blocks in a quad at the University of Sydney, from the 1974 National Film Board of Canada / Film Australia co-prod"
 image_credit:
-created: 2026-11-27 16:03
-updated: 2026-11-27 16:03
+created: 2026-11-29-Sun-12:8pm
+updated: 2026-12-16-Wed-2:55pm
 republished:
 aliases: []
 ig_media_id: "18181050397453904"

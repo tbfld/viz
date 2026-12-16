@@ -10,8 +10,8 @@ tags:
 description:
 extract: "Esso’s map of the Moon"
 image_credit:
-created: 2026-11-27 16:06
-updated: 2026-11-27 16:06
+created: 2026-11-29-Sun-12:8pm
+updated: 2026-12-16-Wed-2:55pm
 republished:
 aliases: []
 ig_media_id: "18361209733266852"

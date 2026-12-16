@@ -1,17 +1,20 @@
 ---
-title: "2026-11-09: Awkward Look Monkey Puppet meme quantum graffiti"
+title: Awkward Look Monkey Puppet meme quantum graffiti
 publish: true
 draft: false
-tags: []
-description:
-extract: "Awkward Look Monkey Puppet meme quantum graffiti"
-image_credit:
-created: 2026-11-09 16:15
-updated: 2026-11-09 16:15
+tags:
+  - meme
+  - graffiti
+description: photo of graffiti
+extract: Awkward Look Monkey Puppet meme quantum graffiti
+image_credit: unknown
+created: 2026-11-11-Wed-7:48pm
+updated: 2026-12-16-Wed-3:20pm
 republished:
 aliases: []
 ig_media_id: "18134565760764264"
-disabled rules: [yaml-title]
+disabled rules:
+  - yaml-title
 ---
 
 Awkward Look Monkey Puppet meme quantum graffiti

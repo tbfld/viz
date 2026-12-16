@@ -9,8 +9,8 @@ tags:
 description:
 extract: "All roads lead to Hegel, apparently"
 image_credit:
-created: 2026-11-27 15:39
-updated: 2026-11-27 15:39
+created: 2026-11-29-Sun-12:8pm
+updated: 2026-12-16-Wed-2:55pm
 republished:
 aliases: []
 ig_media_id: "18142967128730678"

@@ -22,7 +22,7 @@ disabled rules:
 
 Unusually dysfunctional historical plaque
 
-(cf. [[261118-ig-unusually-functional-headstone]])
+(cf. [[261118-unusually-functional-headstone]])
 
 On the front of 77 Barton Street in Macclesfield, where Ian Curtis lived, worked, and died. Photo: Sarah Steele, in the FB group Joy Division Fan Club, 18 May 2024 https://www.facebook.com/groups/23844787597/posts/10163510968257598/
 
