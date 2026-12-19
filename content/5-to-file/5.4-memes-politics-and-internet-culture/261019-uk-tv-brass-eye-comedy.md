@@ -11,7 +11,7 @@ description: UK TV > Brass Eye comedy series > “Drugs” episode > Feb ’97
 extract: “small joy” / “dead children”
 image_credit: Channel 4 (UK)
 created: 2026-11-11-Wed-7:48pm
-updated: 2026-12-16-Wed-3:19pm
+updated: 2026-12-19-Sat-7:30am
 republished:
 aliases: []
 ig_media_id: "18114901433146094"
